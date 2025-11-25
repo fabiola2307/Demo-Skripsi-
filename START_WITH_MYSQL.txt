@@ -1,0 +1,64 @@
+========================================
+  DATABASE SWITCHED TO MYSQL
+  Quick Start Instructions
+========================================
+
+Your application now uses MySQL instead of in-memory storage!
+
+OPTION 1: Using Docker (EASIEST!)
+==================================
+1. Make sure Docker is installed and running
+2. Run: docker-compose up -d
+3. Access: http://localhost:5173
+4. Done! Everything is automatic.
+
+OPTION 2: Manual Setup
+==================================
+1. Install MySQL 8.0 from: https://dev.mysql.com/downloads/installer/
+
+2. Create database:
+   mysql -u root -p
+   CREATE DATABASE rapor_ku CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   EXIT;
+
+3. Or use automated setup:
+   setup-mysql.bat
+
+4. Run the application:
+   - Terminal 1: run-api.bat
+   - Terminal 2: run-web.bat
+
+5. Access: http://localhost:5173
+
+LOGIN CREDENTIALS
+==================================
+Admin:      admin@sdn-tumaluntung.sch.id / admin123
+Principal:  kepsek@sdn-tumaluntung.sch.id / kepsek123
+Teacher:    walikelas@sdn-tumaluntung.sch.id / wali123
+Guru Mapel: wini@sdn-tumaluntung.sch.id / guru123
+
+WHAT CHANGED?
+==================================
+✓ Database: PostgreSQL → MySQL 8.0
+✓ Storage: In-Memory → Persistent Database
+✓ Data is now saved permanently!
+✓ Multiple users can use the app simultaneously
+✓ Production-ready setup
+
+DOCUMENTATION
+==================================
+- Detailed Guide:    MYSQL_SETUP_GUIDE.md
+- Quick Reference:   MYSQL_QUICK_START.md
+- Migration Info:    MYSQL_MIGRATION_COMPLETE.md
+- Full README:       README.md
+
+NEED HELP?
+==================================
+See: MYSQL_SETUP_GUIDE.md#troubleshooting
+
+========================================
+Ready to Go! 🚀
+========================================
+
+
+

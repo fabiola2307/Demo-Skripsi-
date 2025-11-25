@@ -1,0 +1,34 @@
+{
+  "name": "screenshot-automation",
+  "version": "1.0.0",
+  "description": "Automated screenshot capture for the entire application UI",
+  "main": "screenshot-automation.js",
+  "scripts": {
+    "capture": "node screenshot-automation.js",
+    "install-playwright": "npm install playwright",
+    "setup": "npm install",
+    "help": "node -e \"console.log('\\n📸 Screenshot Automation\\n\\nCommands:\\n  npm run setup     - Install dependencies\\n  npm run capture   - Run screenshot automation\\n\\nMake sure your app is running on http://localhost:5173 before capturing!\\n')\""
+  },
+  "keywords": [
+    "screenshot",
+    "automation",
+    "playwright",
+    "testing",
+    "ui"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
+
+
+
+
+
